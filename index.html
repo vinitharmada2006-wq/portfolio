@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Portfolio</title>
+        <style>
+            .navbar {
+                display: flex;
+                justify-content: space-between;
+                background-color: #222;
+                padding: 10px;
+                color: white;
+                align-items: center;
+            }
+
+            .inner-nav {
+                display: flex;
+                gap: 10px;
+            }
+
+            .inner-nav a {
+                color: white;
+                text-decoration: none;
+            }
+
+            h1 {font-size: 19px;}
+            h3 {font-size: 16px;}
+            
+            section {
+                background-color: #ccc;
+                margin: 10px;
+                border-radius: 10px;
+            }
+
+            #aboutme{
+                padding-left: 40px;
+                padding-right: 40px;
+                background-color: aqua;
+                text-align: center;
+            }
+
+            #abouthobby{
+                padding-right: 40px;
+                padding-left: 40px;
+                background-color: pink;
+                text-align: center;
+            }
+
+            .details {
+                background-color: rgb(79, 79, 157);
+            }
+
+            .table {
+                background-color: rgb(179, 74, 74);
+            }
+
+            #video{
+                height: auto;
+                width: 400px;
+            }
+
+            #myform form {
+                display: flex;
+                flex-direction: column;
+                max-width: 400px;
+                margin: 0 auto;
+                gap: 10px;
+            }
+
+            .my-cards {
+                display: flex;
+                flex-direction: row;
+                gap: 20px;
+                justify-content: center;
+            }
+
+            .my-cards .card {
+                background-color: #222;
+                color: white;
+                padding: 20px;
+                border-radius: 10px;
+            }
+
+            .mylogo {
+                max-width: 150px;
+            }
+        </style>
+    </head>
+    <body style="background-color: white;">
+        <nav class="navbar">
+            <img class="mylogo" src="https://www.biyanicolleges.org/wp-content/uploads/2024/03/cropped-cropped-logo-1.png.webp" alt="My Logo Image">
+            <div class="inner-nav">
+                <a href="https://google.com" target="_blank">Home</a>
+                <a href="https://www.biyanicolleges.org/" target="_blank">College</a>
+                <a href="#abouthobby" target="_blank">About Us</a>
+                <a href="#myform">Contact me</a>
+            </div>
+        </nav>
+
+        <section class="myclass" id="aboutme">
+            <h1>My Hobbies</h1>
+            <div class="my-cards">
+                <div class="card">
+                    <h1>My name is Nitesh</h1>
+                    <h3>My name is Nitesh</h3>
+                </div>
+
+                <div class="card">
+                    <h3>I'm from 2nd Sem and from BCA stream.</h3>
+                    <p>I'm from Jaipur and my college name is Biyani College, Jaipur.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="myclass" id="abouthobby">
+            <h1>MY HOBBIES</h1>
+            <h3>My hobbie is playing games</h3>
+            <p>My favourite game is BGMI.This is Multiplayer game.</p>
+        </section>
+
+        <section class="myclass" id="aboutme">
+            <h1>My Progress</h1>
+            <div class="my-cards">
+                <div class="card">
+                    <label>My HTML Progress</label>
+                    <progress value="70" max="100"></progress>
+                </div>
+
+                <div class="card">
+                    <label>My Course Progress</label>
+                    <meter value="5" min="3" max="10" low="4" high="7"></meter>
+                </div>
+            </div>
+        </section>
+
+        <section id="myform" style="background-color: rgb(63, 139, 63);">
+            <form>
+                <h1>Contact Us</h1>
+                <input type="text" name="text" placeholder="Your Name">
+                <input type="email" name="email" placeholder="Your Email">
+                <input type="date" name="date">
+                <select>
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                </select>
+
+                <input list="browsers" id="mylist" placeholder="select or type....">
+                <datalist id="browsers">
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                </datalist>
+
+                <textarea rows="4" placeholder="Your message"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section class="details">
+            <details>
+                <summary>I have a secret</summary>
+                <p>I can solve the Rubik's cube in a minute.</p>
+            </details>
+        </section>
+
+        <section>
+            <label>My HTML progress</label>
+            <progress value="70" max="100"></progress>
+        </section>
+
+        <section>
+            <label>My Course progress</label>
+            <meter value="7" min="3" max="10" low="4" high="7"></meter>
+        </section>
+
+        <section>
+            <input type="color" name="color">
+            <br>
+            <input type="date" name="date">
+            <br>
+            <input type="range" value="70" max="100">
+        </section>
+
+        <section class="table">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Student Name</th>
+                        <th>Student Class</th>
+                        <th>Student Hobby</th>
+                        <th>Student Progress</th>
+                        <th>Student Meter</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Mohit</td>
+                        <td>1st Year</td>
+                        <td>Football</td>
+                        <td><progress value="70" max="100"></progress></td>
+                        <td><meter value="7" min="3" max="10" low="4" high="7"></meter></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Suraj</td>
+                        <td>2nd Year</td>
+                        <td>Cricket</td>
+                        <td><progress value="70" max="100"></progress></td>
+                        <td><meter value="7" min="3" max="10" low="4" high="7"></meter></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <audio controls loop>
+                 <source src="Paro.mp3.crdownload" type="audio/mp3">
+            </audio>
+        </section>
+
+        <section>
+            <video loop controls muted id="video">
+                <source src="spidy.mp4.mp4" type="video/mp4">
+            </video>
+        </section>
+    </body>
+</html>
